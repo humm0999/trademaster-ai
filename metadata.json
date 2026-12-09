@@ -1,0 +1,6 @@
+{
+  "name": "TRADEMASTER AI",
+  "description": "Indian stock market analysis, pre-market scanner, options chain, rule-based intraday signals, risk management, and paper trading assistant with Marathi and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

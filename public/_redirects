@@ -1,0 +1,6 @@
+# Netlify Redirects Configuration
+# When deploying Next.js App Router via netlify.toml (@netlify/plugin-nextjs),
+# do NOT add a blanket "/* /index.html 200" rule because it would hijack /api/* and Next.js routes.
+#
+# Optional: If you want to proxy /api/* to an external cPanel PHP 8.2+ backend instead of Next.js API routes:
+# /api/*  https://api.your-php-backend.com/api/:splat  200
